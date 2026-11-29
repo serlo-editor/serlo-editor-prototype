@@ -1,3 +1,7 @@
+# 🚨 Archived repository 🚨
+
+This repository is no longer maintained. Development of the new Serlo Editor continues at **[serlo-editor/serlo-editor-experiments](https://github.com/serlo-editor/serlo-editor-experiments)**.
+
 # Editor prototype
 
 ## Goal
